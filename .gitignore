@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
+
+# Original Olist dataset - do not upload to GitHub
+data/raw/olist/
+
+# Generated data
+data/processed/
+data/warehouse/
+
+# Log files
+logs/*
+!logs/.gitkeep
